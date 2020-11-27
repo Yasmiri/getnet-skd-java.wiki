@@ -74,4 +74,4 @@
          String payment_id = pagamentoBoleto.PagamentoBoleto(Credenciar.ambiente, Credenciar.ClientID, Credenciar.ClientSecret,  Credenciar.setSeller_id, Amount, order_id, our_number, document_number_boleto, sd.format(date), instruction, first_name, name, documentEnun, document_number,provider, street, number, complement, district, city, state, postal_code);
          // link do boleto
         // https://api-homologacao.getnet.com.br/v1/payments/boleto/{payment_id}/html
-    }
+   
