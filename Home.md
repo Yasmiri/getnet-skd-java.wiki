@@ -1,4 +1,5 @@
 Biblioteca Java para consumo do WebService da GetNet.
+
 **Historico de Versões**
 
 1. Verificação de cartão.
