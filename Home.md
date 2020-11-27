@@ -5,8 +5,29 @@ Meu nome é Vagner Miranda, sou desenvolvedor Java a 10 Anos
 
 Biblioteca Java para consumo do WebService da GetNet.
 
+***
+
+
 Documentação oficial
 1. https://api.getnet.com.br/v1/doc/api
+
+***
+
+
+**Como começar**
+
+Criando a sua conta no Sandbox
+
+https://developers.getnet.com.br/login
+
+Obtenção de chaves de autenticação
+
+Suas chaves de autenticação para o ambiente do Sandbox são disponibilizadas na aba de configurações em Identificação da API.
+
+Na classe Credenciar
+você vai colocar o seu "setSeller_id","ClientID","ClientSecret"
+
+***
 
 **Tutoriais**
 
