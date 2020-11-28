@@ -17,7 +17,7 @@ import javax.swing.JOptionPane;
 
 /**
  *
- * @author conta
+ * @author vagner
  */
 public class TestePagamentoBoleto {
 
