@@ -1,7 +1,29 @@
-Credenciar cred = new Credenciar();
+```java
+import br.com.brinquedosmiranda.http.AutenticacaoServiceHTTP;
+import br.com.brinquedosmiranda.http.PagamentoCreditoHTTP;
+import br.com.brinquedosmiranda.enuns.AmbienteEnum;
+import br.com.brinquedosmiranda.enuns.BrandEnum;
+import br.com.brinquedosmiranda.enuns.DocumentEnum;
+import br.com.brinquedosmiranda.enuns.TransactionEnum;
+import br.com.brinquedosmiranda.util.Credenciar;
+import java.io.FileNotFoundException;
+import java.math.BigDecimal;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpSession;
+import javax.swing.JOptionPane;
 
- //----------------Requisição contendo os dados para pagamento com cartão de crédito--
+/**
+ *
+ * @author conta
+ */
+public class TestePagamentoCartao {
 
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) throws FileNotFoundException {
+        Credenciar cred = new Credenciar();
+        //----------------Requisição contendo os dados para pagamento com cartão de crédito--
         int amount = 125000303;//79 900 30 3
         //----------------Requisição contendo os dados para pagamento com cartão de crédito--
          
@@ -68,3 +90,9 @@ Credenciar cred = new Credenciar();
                 complement, district, city, state, postal_code, session, phone_number_shipping, street_address, number_address,
                 complement_address, districtt_address, city_address, state_address, postal_code_address, transaction, Number_installments, 
                 soft_descriptor, cardNumber, brand, cardholder_name, expiration_month, expiration_year, security_code);
+       
+    }
+
+}
+
+```
